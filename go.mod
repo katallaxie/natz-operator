@@ -15,7 +15,7 @@ tool (
 
 require (
 	github.com/katallaxie/pkg v0.7.11
-	github.com/nats-io/jwt/v2 v2.8.3
+	github.com/nats-io/jwt/v2 v2.9.1
 	github.com/nats-io/nats.go v1.56.0
 	github.com/nats-io/nkeys v0.5.1
 	github.com/pkg/errors v0.9.1
